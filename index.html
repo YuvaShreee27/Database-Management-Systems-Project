@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <h1>Welcome to Your Book Collection</h1>
+    <p>Track and manage your personal library</p>
+    <div class="actions">
+        <a href="{{ url_for('books') }}" class="btn">View All Books</a>
+        <a href="{{ url_for('add_book') }}" class="btn btn-primary">Add New Book</a>
+    </div>
+</div>
+
+<div class="stats">
+    <div class="stat-card">
+        <h3>Total Books</h3>
+        <p>{{ total_books }}</p>
+    </div>
+    <div class="stat-card">
+        <h3>Recently Added</h3>
+        <p>See your latest additions</p>
+    </div>
+</div>
+{% endblock %}
